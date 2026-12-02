@@ -1,0 +1,13 @@
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.38.0
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+scikit-image>=0.22.0
+opencv-python-headless>=4.9.0
+pillow>=10.0.0
+numpy>=1.26.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+tqdm>=4.66.0

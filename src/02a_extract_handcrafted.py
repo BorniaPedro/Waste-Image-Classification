@@ -109,7 +109,7 @@ def main():
     np.save(out_dir / "y.npy", y)
     np.save(out_dir / "folds.npy", folds)
 
-    print(f"\nExtração concluída! {n_samples} amostras salvas em '{out_dir}/':")
+    print(f"\nExtração concluída. {n_samples} amostras salvas em '{out_dir}/':")
     print(f"  y.npy: {y.shape} ({y.dtype})")
     print(f"  folds.npy: {folds.shape} ({folds.dtype})")
     print(f"  handcrafted_orig.npy: {feat_orig.shape} ({feat_orig.dtype})")

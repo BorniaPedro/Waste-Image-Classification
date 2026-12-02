@@ -3,15 +3,13 @@ from pathlib import Path
 import pandas as pd
 from sklearn.model_selection import StratifiedKFold
 
-EXTENSOES_VALIDAS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
-
 
 def encontrar_raiz_classes(pasta_base: Path) -> Path:
     """Se o zip extraiu uma pasta intermediária única (ex: raw/RealWaste/Cardboard), entra nela."""
     atual = pasta_base
     while True:
         subdirs = [d for d in atual.iterdir() if d.is_dir() and not d.name.startswith(".")]
-        imagens_diretas = [f for f in atual.iterdir() if f.is_file() and f.suffix.lower() in EXTENSOES_VALIDAS]
+        imagens_diretas = [f for f in atual.iterdir() if f.is_file() and f.suffix.lower() == ".jpg"]
         if len(subdirs) == 1 and len(imagens_diretas) == 0:
             atual = subdirs[0]
         else:
@@ -38,7 +36,7 @@ def main():
         pasta_classe = raiz / classe
         arquivos = sorted([
             f for f in pasta_classe.iterdir()
-            if f.is_file() and f.suffix.lower() in EXTENSOES_VALIDAS
+            if f.is_file() and f.suffix.lower() == ".jpg"
         ])
         for arq in arquivos:
             registros.append({

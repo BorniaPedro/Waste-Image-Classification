@@ -1,0 +1,14 @@
+idx,rel_path,y_true,true_label,y_pred,pred_label,confidence,tipo
+237,Cardboard/Cardboard_312.jpg,0,Cardboard,0,Cardboard,0.9999980330467224,acerto
+845,Food Organics/Food Organics_75.jpg,1,Food Organics,1,Food Organics,0.9949787855148315,acerto
+909,Glass/Glass_132.jpg,2,Glass,2,Glass,0.9999971985816956,acerto
+1720,Metal/Metal_485.jpg,3,Metal,3,Metal,0.9999982118606567,acerto
+2521,Miscellaneous Trash/Miscellaneous Trash_495.jpg,4,Miscellaneous Trash,4,Miscellaneous Trash,0.9999986290931702,acerto
+3031,Paper/Paper_58.jpg,5,Paper,5,Paper,0.9999961853027344,acerto
+3298,Plastic/Plastic_299.jpg,6,Plastic,6,Plastic,0.9999971389770508,acerto
+4114,Textile Trash/Textile Trash_203.jpg,7,Textile Trash,7,Textile Trash,0.9935168027877808,acerto
+4499,Vegetation/Vegetation_264.jpg,8,Vegetation,8,Vegetation,0.9969873428344727,acerto
+3351,Plastic/Plastic_346.jpg,6,Plastic,3,Metal,0.9925594329833984,erro
+1528,Metal/Metal_311.jpg,3,Metal,6,Plastic,0.9843800663948059,erro
+2461,Miscellaneous Trash/Miscellaneous Trash_440.jpg,4,Miscellaneous Trash,6,Plastic,0.999995231628418,erro
+3520,Plastic/Plastic_499.jpg,6,Plastic,2,Glass,0.9922943711280823,erro

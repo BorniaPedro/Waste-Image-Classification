@@ -7,7 +7,11 @@ Lê results/predictions/gradcam_samples.csv e gera em results/figures/ (300 DPI)
 """
 
 import argparse
+import os
 from pathlib import Path
+
+os.environ.setdefault("KMP_DUPLICATE_LIB_OK", "TRUE")
+
 import cv2
 import matplotlib.pyplot as plt
 import numpy as np

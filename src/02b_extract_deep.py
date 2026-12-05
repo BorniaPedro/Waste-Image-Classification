@@ -94,7 +94,7 @@ def extract_backbone_features(
     feat_dim = cfg["dim"]
     n_samples = len(df)
 
-    print(f"\nCarregando {backbone_key} ({model_id}) em {device}...")
+    print(f"\nCarregando {backbone_key} ({model_id}) em {device}")
     processor = AutoImageProcessor.from_pretrained(model_id)
     model = AutoModel.from_pretrained(model_id).to(device)
     model.eval()

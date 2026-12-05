@@ -1,0 +1,5 @@
+estrategia,baseline,fusao_f1_mean,baseline_f1_mean,diff_mean,folds_vencidos_de_10,wilcoxon_stat,p_value_unilateral,p_value_bilateral,significativo_p05
+Early Fusion (ConvNeXt+DINOv2+Handcrafted),DINOv2 + SVM-RBF (com_aug),0.9638517863372403,0.9536212790606415,0.010230507276598733,10,55.0,0.0009765625,0.001953125,True
+Proposta: Block-L2 + SVM-RBF,DINOv2 + SVM-RBF (com_aug),0.9634053622963666,0.9536212790606415,0.009784083235725083,9,54.0,0.001953125,0.00390625,True
+Proposta: Stacking Heterogeneo,DINOv2 + SVM-RBF (com_aug),0.9609455358698387,0.9536212790606415,0.007324256809197216,9,53.0,0.0029296875,0.005859375,True
+Late Fusion (Soft Voting Simples),DINOv2 + SVM-RBF (com_aug),0.9592373726627732,0.9536212790606415,0.005616093602131711,8,50.0,0.009765625,0.01953125,True
